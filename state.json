@@ -1,4 +1,12 @@
 {
+  "https://cheapfood.co.uk/box-of-my-protein-crispy-square-marshmallow-12-x-30g/": {
+    "first_seen": "2026-12-16T16:57:14.042584+00:00",
+    "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/29831/55778/Untitled_design_-_2026-08-13T091339.870__71830.1786608952.png?c=2",
+    "price": "\u00a33.84",
+    "source": "https://cheapfood.co.uk/food/sports-energy/?sort=newest",
+    "title": "Box of My Protein - Crispy Square - Marshmallow -12 x 30g",
+    "was_price": null
+  },
   "https://cheapfood.co.uk/grenade-carb-killer-chocolate-chip-salted-caramel-protein-bar-60g/": {
     "first_seen": "2026-12-04T17:21:50.773416+00:00",
     "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/18448/32144/Untitled%2520design%2520-%25202022-12-20T121527.914.0g1DDV1TO0eeCfArH29tVg__95281.1671539073.png?c=2",
@@ -15,14 +23,6 @@
     "title": "Grenade - Chocolate Chip Cookie Dough - High Protein - Low Sugar - Protein Bar - 60g",
     "was_price": null
   },
-  "https://cheapfood.co.uk/grenade-oreo-high-protein-low-sugar-protein-bar-60g/": {
-    "first_seen": "2026-12-14T14:46:36.281192+00:00",
-    "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/22199/40015/Untitled%2520design%2520-%25202023-12-22T111518.577.PekxyyZK0ESIMZUFIHknAA__43360.1703243758.png?c=2",
-    "price": "\u00a30.55",
-    "source": "https://cheapfood.co.uk/food/sports-energy/?sort=newest",
-    "title": "Grenade - Oreo - High Protein - Low Sugar - Protein Bar - 60g",
-    "was_price": "\u00a31.99"
-  },
   "https://cheapfood.co.uk/my-protein-brownie-chocolate-chip-23g-protein-75g/": {
     "first_seen": "2026-12-10T20:05:59.149486+00:00",
     "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/26648/49296/_%2520-%25202025-02-20T142750.974.i0AHAoNyp0aj6rqnYOWrGw__82842.1740061961.png?c=2",
@@ -31,12 +31,12 @@
     "title": "My Protein - Brownie - Chocolate Chip - 23g Protein - 75g",
     "was_price": null
   },
-  "https://cheapfood.co.uk/my-protein-crispy-wafer-chocolate-flavour-42g/": {
-    "first_seen": "2026-12-16T05:49:46.257793+00:00",
-    "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/22983/41641/Untitled%2520design%2520-%25202024-03-11T092828.892.J2n6rjAf20Cpf6jozJAIrw__61112.1710149406.png?c=2",
-    "price": "\u00a30.99",
+  "https://cheapfood.co.uk/my-protein-crispy-square-marshmallow-30g/": {
+    "first_seen": "2026-12-16T16:57:14.042584+00:00",
+    "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/29553/55206/Untitled_design_-_2026-07-10T084431.467__05391.1783669519.png?c=2",
+    "price": "\u00a30.49",
     "source": "https://cheapfood.co.uk/food/sports-energy/?sort=newest",
-    "title": "My Protein - Crispy Wafer - Chocolate Flavour - 42g",
+    "title": "My Protein - Crispy Square - Marshmallow - 30g",
     "was_price": null
   },
   "https://cheapfood.co.uk/n-ck-s-caramel-chocolate-protein-bar-no-added-sugar-50g/": {
@@ -93,6 +93,14 @@
     "price": "\u00a30.79",
     "source": "https://cheapfood.co.uk/food/sports-energy/?sort=newest",
     "title": "Warrior - Raw - Salted Caramel Flavoured Protein Oat Bar - 75g",
+    "was_price": null
+  },
+  "https://cheapfood.co.uk/warrior-raw-white-chocolate-cranberry-flavoured-protein-oat-bar-75g/": {
+    "first_seen": "2026-12-16T16:57:14.042584+00:00",
+    "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/29643/55389/Untitled_design_-_2026-07-21T115512.361__51414.1784631370.png?c=2",
+    "price": "\u00a30.79",
+    "source": "https://cheapfood.co.uk/food/sports-energy/?sort=newest",
+    "title": "Warrior - Raw - White Chocolate Cranberry Flavoured Protein Oat Bar - 75g",
     "was_price": null
   }
 }
