@@ -18,10 +18,10 @@
   "https://cheapfood.co.uk/my-protein-brownie-chocolate-chip-23g-protein-75g/": {
     "first_seen": "2026-12-10T20:05:59.149486+00:00",
     "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/26648/49296/_%2520-%25202025-02-20T142750.974.i0AHAoNyp0aj6rqnYOWrGw__82842.1740061961.png?c=2",
-    "price": "\u00a31.25",
+    "price": "\u00a30.63",
     "source": "https://cheapfood.co.uk/food/sports-energy/?sort=newest",
     "title": "My Protein - Brownie - Chocolate Chip - 23g Protein - 75g",
-    "was_price": null
+    "was_price": "\u00a31.25"
   },
   "https://cheapfood.co.uk/my-protein-crispy-wafer-chocolate-flavour-42g/": {
     "first_seen": "2026-12-23T11:18:20.129646+00:00",
@@ -45,14 +45,6 @@
     "price": "\u00a31.25",
     "source": "https://cheapfood.co.uk/food/sports-energy/?sort=newest",
     "title": "N!ck's - Peanut Butter Protein Bar - No Added Sugar - 50g",
-    "was_price": null
-  },
-  "https://cheapfood.co.uk/trek-protein-flapjack-bar-lotus-biscoff-vegan-50g/": {
-    "first_seen": "2026-12-23T11:18:20.129646+00:00",
-    "image": "https://cdn11.bigcommerce.com/s-axqppvczl4/images/stencil/500x659/products/28791/53632/Untitled%2520design%2520-%25202025-11-14T140809.763.6LwATVVN3k6EW6VRJa9UfA__76721.1763129442.png?c=2",
-    "price": "\u00a30.45",
-    "source": "https://cheapfood.co.uk/food/sports-energy/?sort=newest",
-    "title": "Trek - Protein Flapjack Bar - Lotus Biscoff - Vegan - 50g",
     "was_price": null
   },
   "https://cheapfood.co.uk/warrior-crunch-white-chocolate-crisp-flavour-high-protein-bar-64g/": {
